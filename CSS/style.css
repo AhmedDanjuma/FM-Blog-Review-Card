@@ -37,6 +37,7 @@ body {
     line-height: 150%;
     box-shadow: 10px 10px rgb(0, 0, 0);
     transition: 1s;
+    border: 1px solid var(--gray-950);
 }
 
 .container:hover {
